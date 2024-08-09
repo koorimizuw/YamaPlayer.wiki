@@ -13,6 +13,7 @@
     - [Audio Linkと連結する](#Audio-Linkと連結する)
     - [LTCGIと連結する](#LTCGIと連結する)
     - [ダイナミックプレイリスト機能を使う](#ダイナミックプレイリスト機能を使う)
+- [バージョン管理](#バージョン管理)
 - [よくあるご質問](#よくあるご質問)
 
 ## 動作環境
@@ -182,6 +183,12 @@ LTCGIと連結したい場合は必ず事前にLTCGIを導入してください�
 
 ### ダイナミックプレイリスト機能を使う
 v1.4.7以前のバージョンは、[YamachanWebUnit](https://github.com/koorimizuw/YamachanWebUnit)の導入は必須でしたが、v1.4.7からオプションになりました。YamachanWebUnitをプロジェクトに追加すると、ダイナミックプレイリスト機能は自動的に有効になります。VCCか[Github](https://github.com/koorimizuw/YamachanWebUnit/releases)から導入してください。
+
+## バージョン管理
+<img src="https://github.com/user-attachments/assets/3a21430f-a11f-44ed-9aa9-84fc6fd7de82" width="400"></br>  
+バージョンとアップデートの確認はVCCと「YamaPlayer - バージョン」からできる。
+- 自動更新  
+Unity起動時に自動的に最新版に更新される
 
 ## よくあるご質問
 - バージョン更新したら動画プレイヤーが壊れた
