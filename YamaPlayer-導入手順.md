@@ -1,3 +1,20 @@
+## 目次
+- [動作環境](#動作環境)
+- [設置方法](#設置方法)
+    - [メニューから追加する](#メニューから追加する)
+    - [フォルダからprefabを追加する](#フォルダからprefabを追加する)
+    - [各コントローラーの機能](#各コントローラーの機能)
+- [基本設定](#基本設定)
+    - [UI](#UI)
+    - [デフォルト設定](#デフォルト設定)
+    - [プレイリスト](#プレイリスト)
+    - [権限](#権限)
+- [高度な設定](#高度な設定)
+    - [Audio Linkと連結する](#Audio-Linkと連結する)
+    - [LTCGIと連結する](#LTCGIと連結する)
+    - [ダイナミックプレイリスト機能を使う](#ダイナミックプレイリスト機能を使う)
+- [よくあるご質問](#よくあるご質問)
+
 ## 動作環境
 - Unity: 2022.3.22f1
 - VRChat SDK: >= 3.6.0
@@ -100,10 +117,10 @@ Unity Video PlayerとAVPro Video Playerが選択可能。Unity Video Playerは�
 - 低遅延モード  
 配信が低遅延で再生される
 - Audio Link  
-[Audio Linkと連結する](https://github.com/koorimizuw/YamaPlayer/wiki/YamaPlayer-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86#audio-link%E3%81%A8%E9%80%A3%E7%B5%90%E3%81%99%E3%82%8B)を参考
+[Audio Linkと連結する](#Audio-Linkと連結する)を参考
 
 - LTCGI  
-[LTCGIと連結する](https://github.com/koorimizuw/YamaPlayer/wiki/YamaPlayer-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86#ltcgi%E3%81%A8%E9%80%A3%E7%B5%90%E3%81%99%E3%82%8B)を参考
+[LTCGIと連結する](#LTCGIと連結する)を参考
 
 ### プレイリスト
 「YamaPlayer - プレイリスト - プレイリストを編集する」ボタンからプレイリストエディタを開く。
@@ -162,6 +179,9 @@ LTCGIと連結したい場合は必ず事前にLTCGIを導入してください�
 > 自動設定はCustomRenderTextrueの設定とスクリーンにLTCGIコンポーネントを付けることまでできますが、床のマテリアルはLTCGI対応のものじゃないとうまく反射しないです、ご注意ください。
 - 手動で設定する  
 [LTCGI Documentation](https://ltcgi.dev/Getting%20Started/Setup/Controller)を参考する
+
+### ダイナミックプレイリスト機能を使う
+v1.4.7以前のバージョンは、[YamachanWebUnit](https://github.com/koorimizuw/YamachanWebUnit)の導入は必須でしたが、v1.4.7からオプションになりました。YamachanWebUnitをプロジェクトに追加すると、ダイナミックプレイリスト機能は自動的に有効になります。VCCか[Github](https://github.com/koorimizuw/YamachanWebUnit/releases)から導入してください。
 
 ## よくあるご質問
 - バージョン更新したら動画プレイヤーが壊れた
