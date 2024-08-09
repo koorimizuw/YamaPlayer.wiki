@@ -1,3 +1,4 @@
+YamaPlayerをUnityでの設置方法を説明します。まだYamaPlayerを未導入の方は[YamaPlayer 導入手順](https://github.com/koorimizuw/YamaPlayer/wiki/YamaPlayer-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86)を見てください。
 ## 目次
 - [動作環境](#動作環境)
 - [設置方法](#設置方法)
