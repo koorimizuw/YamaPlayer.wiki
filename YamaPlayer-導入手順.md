@@ -99,10 +99,11 @@ Unity Video PlayerとAVPro Video Playerが選択可能。Unity Video Playerは�
 
 - 低遅延モード  
 配信が低遅延で再生される
+- Audio Link  
+[Audio Linkと連結する](https://github.com/koorimizuw/YamaPlayer/wiki/YamaPlayer-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86#audio-link%E3%81%A8%E9%80%A3%E7%B5%90%E3%81%99%E3%82%8B)を参考
 
 - LTCGI  
-
-- Audio Link  
+[LTCGIと連結する](https://github.com/koorimizuw/YamaPlayer/wiki/YamaPlayer-%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86#ltcgi%E3%81%A8%E9%80%A3%E7%B5%90%E3%81%99%E3%82%8B)を参考
 
 ### プレイリスト
 「YamaPlayer - プレイリスト - プレイリストを編集する」ボタンからプレイリストエディタを開く。
