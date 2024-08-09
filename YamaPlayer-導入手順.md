@@ -20,7 +20,7 @@
 - VRChat SDK: >= 3.6.0
 - LTCGI: 1.6.1 (オプション)
 - AudioLink: 1.4.0 (オプション)
-- YamachanWebUnit: 1.0.1 (オプション)
+- YamachanWebUnit: 1.1.0 (オプション)
 > [!NOTE]
 > ダイナミックプレイリスト機能を使用するには、YamachanWebUnitの導入が必要です。
 
