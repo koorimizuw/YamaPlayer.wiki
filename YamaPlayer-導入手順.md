@@ -150,7 +150,7 @@ Audio Linkと連結したい場合は必ず事前にAudio Linkを導入してく
     2. AudioLinkを設定するボタンを押す
     3. 複数動画プレイヤーでAudioLinkを使いたい場合はデフォルトで使いたくない動画プレイヤーのチェックを一旦外す
 - 手動で設定する  
-[Audio Link Wiki](https://github.com/llealloo/audiolink/wiki/setup)の手順に参考する
+[Audio Link Wiki](https://github.com/llealloo/audiolink/wiki/setup)を参考する
 
 ### LTCGIと連結する
 LTCGIと連結したい場合は必ず事前にLTCGIを導入してください。
@@ -164,4 +164,8 @@ LTCGIと連結したい場合は必ず事前にLTCGIを導入してください�
 [LTCGI Documentation](https://ltcgi.dev/Getting%20Started/Setup/Controller)を参考する
 
 ## よくあるご質問
+- バージョン更新したら動画プレイヤーが壊れた
+
+YamaPlayerのprefabがunpackされているかご確認ください、prefabをunpackすると、新しいバージョンのファイルが入った時に、新しい設定が自動的に反映されません。必要な時以外はunpackしないことがおすすめです。
+
 
