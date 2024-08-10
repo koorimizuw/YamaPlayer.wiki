@@ -14,6 +14,8 @@ YamaPlayerをUnityでの設置方法を説明します。まだYamaPlayerを未�
     - [Audio Linkと連結する](#Audio-Linkと連結する)
     - [LTCGIと連結する](#LTCGIと連結する)
     - [ダイナミックプレイリスト機能を使う](#ダイナミックプレイリスト機能を使う)
+    - [追加のサブスクリーンを設置する](#追加のサブスクリーンを設置する)
+    - [追加のAudioSourceを設置する](#追加のAudioSourceを設置する)
 - [バージョン管理](#バージョン管理)
 - [よくあるご質問](#よくあるご質問)
 
@@ -187,6 +189,30 @@ LTCGIと連結したい場合は必ず事前にLTCGIを導入してください�
 
 ### ダイナミックプレイリスト機能を使う
 v1.4.7以前のバージョンは、[YamachanWebUnit](https://github.com/koorimizuw/YamachanWebUnit)の導入は必須でしたが、v1.4.7からオプションになりました。YamachanWebUnitをプロジェクトに追加すると、ダイナミックプレイリスト機能は自動的に有効になります。VCCか[Github](https://github.com/koorimizuw/YamachanWebUnit/releases)から導入してください。
+
+### 追加のサブスクリーンを設置する
+- サブスクリーンprefabを使う  
+1. [こちらの手順](#メニューから追加する)でシーンにサブスクリーンのprefabを追加する
+2. インスペクタから同期先の動画プレイヤーを選択する
+
+- 手動で設置する  
+<img src="https://github.com/user-attachments/assets/d447894a-43a6-4773-98ab-a1037cb2a9b5" width="400"></br>
+1. 「YamaPlayer本体 - 設定」ページを開く
+2. 一番下のスクリーンのリストの「+」ボタンを押す
+3. 設置したいオブジェクトを選択する
+
+追加できるオブジェクト:
+- Renderer
+- RawImage
+- Material
+
+### 追加のAudioSourceを設置する  
+<img src="https://github.com/user-attachments/assets/0207aadd-bfb0-4ed8-8063-24aaecb6bead" width="400"></br>
+1. YamaPlayer本体配下のAudioSourceをコピーする  
+<img src="https://github.com/user-attachments/assets/cc1e9d90-7a39-420f-80c7-58cf8d0a763f" width="400"></br>
+2. コピーされたオーディオソースに「YamaPlayerAudioSource」コンポーネントを付ける  
+<img src="https://github.com/user-attachments/assets/2df0b4b4-c21b-4bff-8ce3-4db3bede0959" width="400"></br>
+3. 「Controller」から同期先の動画プレイヤーを選択する
 
 ## バージョン管理
 <img src="https://github.com/user-attachments/assets/3a21430f-a11f-44ed-9aa9-84fc6fd7de82" width="400"></br>  
