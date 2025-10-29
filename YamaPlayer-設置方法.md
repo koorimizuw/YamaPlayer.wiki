@@ -191,6 +191,8 @@ LTCGIと連結したい場合は必ず事前にLTCGIを導入してください�
 
 ### ダイナミックプレイリスト機能を使う
 v1.4.7以前のバージョンは、[YamachanWebUnit](https://github.com/koorimizuw/YamachanWebUnit)の導入は必須でしたが、v1.4.7からオプションになりました。YamachanWebUnitをプロジェクトに追加すると、ダイナミックプレイリスト機能は自動的に有効になります。VCCか[Github](https://github.com/koorimizuw/YamachanWebUnit/releases)から導入してください。
+> [!WARNING]
+> iOS版のAVProプレイヤーはrtspプロトコル対応してないため、iOS版ではダイナミックプレイリスト機能が使えません
 
 ### 追加のサブスクリーンを設置する
 - サブスクリーンprefabを使う  
